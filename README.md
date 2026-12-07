@@ -32,6 +32,7 @@ Repo mirrors:
     - [Windows](#windows)
     - [MacOS](#macos)
   - [File System](#file-system)
+  - [Chrome Extension](#chrome-extension)
 - [Programming](#programming)
 - [Related Specifications](#related-specifications)
 - [Resources](#resources)
@@ -133,6 +134,9 @@ Repo mirrors:
 
 #### File System
 - [GeminiFS](https://github.com/harkaitz/c-geminifs) (C) - FUSE filesystem for Gemini capsules.
+
+### Chrome Extension
+- [Gemskimmer](https://chromewebstore.google.com/detail/gemskimmer-open-gemtext-i/hkbkhaobgpiofimphbnemfdjjoagjngj) - Opens Gemini links in Chrome's side panel.
 
 ## Programming
 - [Agunua](https://framagit.org/bortzmeyer/agunua) (Python) - Gemini library to write clients. Includes IRI support, gemtext parsing and CLI tool.
@@ -262,6 +266,7 @@ Repo mirrors:
 - __gemini://flounder.online__ ([https version](https://flounder.online/)) - host small Gemini web pages over https and Gemini ([repo](https://github.com/alexwennerberg/flounder)).
 - __gemini://geminispace.info__ - public search provider for Gemini ([repo](https://sr.ht/~rwa/geminispace.info)).
 - __gemini://geddit.glv.one__ - interactive link service (with comments).
+- __gemini://gemstash.link__ - Social bookmark site for gemini discoveries
 - __gemini://glv.one__ - free platform as a service (PaaS) that runs any Gemini server (packaged as a Docker image) in the cloud.
 - __gemini://gemini.omarpolo.com/cgi/gempkg/__ - interface for the OpenBSD ports collection.
 - __gemini://gemplex.space/__ - experimental Search Engine for Gemini written in Go
@@ -277,6 +282,7 @@ Repo mirrors:
 - __gemini://rawtext.club/~sloum/cgi/weather__ - US weather reports by zip code.
 - __gemini://tilde.cafe/~stack/weather__ - weather forecast powered by wttr.in
 - [GemCities](https://gemcities.com) - Gemini hosting from a web frontend.
+- __gemini://gemlogger.com__ - Simple web or gemini based editor and free-forever capsule hosting
 - __gemini://houston.gmi.bacardi55.io__ - A simple tool to check if a capsule is up or not
 - __gemini://tlgs.one__ - ([http version](https://tlgs.one)) Another public search provider for Gemini([repo](https://github.com/marty1885/tlgs)).
 - __gemini://betahowto.duckdns.org__ - Yggdrasil DokuWiki Satellite ([repo](https://github.com/YGGverse/bdoku))
