@@ -141,6 +141,7 @@ Repo mirrors:
 - [cuipod](https://github.com/aegis-dev/cuipod) (C#) - Simple yet flexible framework for Gemini protocol server.
 - [gemclient](https://github.com/Koshroy/gemclient) (Nim) - rich client library for the Gemini Protocol.
 - [gemini](https://github.com/kulak/gemini) (Go) - Server side Gemini protocol + Titan protocol implementation that matches standard GO http API.
+- [Gemini Serpens](https://github.com/daxAKAhackerman/gemini-serpens) (Python) - A Python framework to create dynamic Gemini applications, inspired by FastAPI.
 - [gig](https://github.com/pitr/gig) (Go) - Gemini framework.
 - [gmir](https://github.com/codesoap/gmir) (Go) - A reader for gmi files
 - [go-gemini](https://git.sr.ht/~yotam/go-gemini) (Go) - library that provides an easy interface to create client and servers.
