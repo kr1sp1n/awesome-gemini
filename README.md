@@ -119,6 +119,7 @@ Repo mirrors:
 - [Phaedra](https://oppen.digital/software/phaedra/) (Java) - Gemini client for Android supporting even very old ones; author recommends using Ariana if a current Android is at hand.
 - [Rosy Crow](https://rosy-crow.app) (C#) - An Android client built using .NET MAUI.
 - [The Mews Browser](https://code.randogoth.com/randogoth/the-mews) (Flutter) - Reader for Mews Profile WAP pages, Gemini and Spartan. With bookmarks, subscriptions, quotations.
+- [tsubu](https://github.com/qbju/tsubu) (Java) - tiny Android client (under 50 KB) for Gemini, Titan, Scroll, Spartan, Nex and Guppy.
 - [Xenia](https://codeberg.org/tslocum/xenia) (Java) - Gemini proxy for Android.
 - [sterrenkijker](https://codeberg.org/mochapi/sterrenkijker) (Dart) - A modern & pretty gemini client for phones and computers
 
