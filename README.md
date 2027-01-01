@@ -21,6 +21,7 @@ Repo mirrors:
 - [Official gemtext specification](https://geminiprotocol.net/docs/gemtext-specification.gmi)
 - [protocol spec discussion and development](https://gitlab.com/gemini-specification/protocol)
 - [gemini-text spec discussion and development](https://gitlab.com/gemini-specification/gemini-text)
+- [Gemini to PDF](https://neocortexai.in/gemini-to-pdf) - Privacy-first Chrome extension to export Google Gemini conversations to clean PDF, Markdown, and JSON locally with zero server uploads.
 
 ## Contents
 
