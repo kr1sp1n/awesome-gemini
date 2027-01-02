@@ -357,7 +357,6 @@ Repo mirrors:
 - [Soweli Lukin](https://alexschroeder.ch/soweli-lukin)
 - [Vulpes proxy](https://proxy.vulpes.one/gemini/gemini.circumlunar.space/)
 - [koyu.space GemProxy](https://gemproxy.koyu.space)
-- [Wobbly](https://www.warmedal.se/~wobbly/)
 - [Tildeverse Gemini Proxy](https://gemini.tildeverse.org)
 - [yah2g: yet another http-to-gemini](https://gem.any-key.press/)
 
